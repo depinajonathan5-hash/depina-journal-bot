@@ -1,0 +1,19 @@
+{
+  "name": "depina-trading-journal-bot",
+  "version": "1.0.0",
+  "description": "Personal trade journal Discord bot for DePina Trading Co.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "deploy-commands": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "better-sqlite3": "^11.5.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
